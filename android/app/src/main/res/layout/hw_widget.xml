@@ -1,35 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
+    android:layout_height="wrap_content"
     android:layoutDirection="rtl"
     android:orientation="vertical"
-    android:padding="12dp"
-    android:background="@android:color/white">
+    android:padding="14dp"
+    android:background="@drawable/widget_bg">
 
     <TextView
         android:id="@+id/widget_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="start"
+        android:textAlignment="viewStart"
         android:text="שיעורי בית למחר"
         android:textStyle="bold"
         android:textSize="14sp"
-        android:textColor="#111111" />
+        android:textColor="#FFFFFF" />
 
     <TextView
         android:id="@+id/widget_items"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
+        android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
+        android:gravity="start"
+        android:textAlignment="viewStart"
         android:text="טוען..."
         android:textSize="13sp"
-        android:textColor="#222222" />
+        android:textColor="#F1F5F9" />
 
     <TextView
         android:id="@+id/widget_updated"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="start"
+        android:textAlignment="viewStart"
         android:textSize="11sp"
-        android:textColor="#666666" />
+        android:textColor="#CBD5E1" />
 </LinearLayout>
